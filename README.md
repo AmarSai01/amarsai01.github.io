@@ -2,6 +2,8 @@
 
 Hand-designed and built from scratch by **Amareshwar Thuraka**, with care, for whoever lands here.
 
+![The custom 404 page: someone typed /civic, and the page suggests CivicIntent](docs/preview-404.png)
+
 ## What's inside
 
 - `index.html`: the home page. For now it takes you to my GitHub profile.
